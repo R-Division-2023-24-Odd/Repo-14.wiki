@@ -155,7 +155,7 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/147159328/3fb6c857-c096-4e0e-bef7-03ad6ffa1fd6)
 
-## Interaction Between Subsystems:
+## 2.6.5 Interaction Between Subsystems:
 
 <html>
 <body>
