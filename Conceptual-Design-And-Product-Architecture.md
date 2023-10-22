@@ -49,6 +49,26 @@ SL. No. | Subsystem
 
 # 2.5 Morphological Chart:
 
+# 2.6 Concept Generation:
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+-- | -- | -- | -- | --
+  |   |   |   |  
+STORE ITEM | CYLINDRICAL PIPE | BOX | SPIRAL | CUBICAL BOX
+MOVEMENT OF ITEMS | SLIDER | CONVEYOR BELT | ROLLER CONVEYER | ROBOTIC ARMS
+DISPENSED ITEM COLLECTOR | BOWL | BOX | CONICAL FLASK | GLASS
+SENSE ITEM | TCS3200 | PHOTOELECTRIC SENSOR | IR SENSOR | RASBERRY PI CAMERA
+SORTING ITEMS | SERVO MOTOR | DC MOTOR | STEPPER MOTOR | PNEUMATIC ACTUATOR
+ITEMS USED FOR SORTING | GEMS | BEADS | COLOUR BALLS | PLASTIC COINS
+PROCESS COMPLETION INDICATOR | BUZZER | BEEPING SOUND | LED BULB | SPEAKER
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 
