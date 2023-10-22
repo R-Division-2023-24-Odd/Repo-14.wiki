@@ -27,11 +27,7 @@
 
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/147159328/c85fbf9f-1822-4b65-8c8c-c1c11db8373b)
 
-# 2.3 Function Clustering:
-
-![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/147159328/3fb6c857-c096-4e0e-bef7-03ad6ffa1fd6)
-
-# 2.4 Sub-system Identification:
+# 2.3 Sub-system Identification:
 
 <html>
 <body>
@@ -47,9 +43,9 @@ SL. No. | Subsystem
 </body>
 </html>
 
-# 2.5 Morphological Chart:
+# 2.4 Morphological Chart:
 
-# 2.6 Concept Generation:
+# 2.5 Concept Generation:
 
 <html>
 <body>
@@ -69,7 +65,121 @@ PROCESS COMPLETION INDICATOR | BUZZER | BEEPING SOUND | LED BULB | SPEAKER
 <!--EndFragment-->
 </body>
 </html>
+ 
+## 2.5.1 Generated Concepts:
+
+![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/147159328/44cb77c8-5c11-46f6-a5c3-b7f59c6df998)
 
 
 
+# 2.6 Concept Evaluation And Product Architecture:
+##  Assigned Weightage:
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
+Objectives | Weights
+-- | --
+Safety | 7
+Ease of use | 8
+Portability | 5
+Use of standard parts | 4
+Cost | 3
+
+<!--EndFragment-->
+</body>
+</html>
+
+##  Pugh Chart:
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+Design Objectives | Weights | Design 1 (H) | Design 2 (N) | Design 3 (M) | Design 4 (A)
+-- | -- | -- | -- | -- | --
+Safety | 7 | ++ | Datum | - | - -
+Ease of use | 8 | + | Datum | 0 | - -
+Portability | 5 | - | Datum | 0 | ++
+Use of standard parts | 4 | ++ | Datum | + | -
+Cost | 3 | - | Datum | - - | 0
+Score(+) |   | 30 | 0 | 4 | 10
+Score (-) |   | 8 | 0 | 13 | 34
+Total |   | 22 | 0 | -9 | -24
+
+<!--EndFragment-->
+</body>
+</html>
+
+## 2.6.1 Justification For Score Given:
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+Design No. | Objective | Score Allocated | Justification for the Score
+-- | -- | -- | --
+1 | Safety | ++ | No more complexity in sliding items.
+||Ease of Use | + | No man efforts.
+||Portability | - | Only rotates less then 180 degrees
+||Use of standard parts | ++ | Use of less materials and more easily available.
+||Cost | - | More costly materials used.
+2 | Safety | Datum | -
+||Ease of Use | Datum | -
+||Portability | Datum | -
+||Use of standard parts | Datum | -
+||Cost | Datum | -
+3 | Safety | - | due to roller conveyer
+||Ease of Use | 0 | same
+||Portability | 0 | Rotated same as conveyer belt.
+||Use of standard parts | + | easlily available because roller conveyer is used frequently
+||Cost | - - | It charge more amount to roller conveyer
+4 | Safety | - - | Items may fall down,no efficiently working.
+||Ease of Use | - - | Difficult to handle to user
+||Portability | ++ | Easily can be moved from one place to another
+||Use of standard parts | - | Difficult to get robotic arms
+||Cost | 0 | No more cost to get items
+
+<!--EndFragment-->
+</body>
+</html>
+
+## 2.6.2 Selected Design:
+
+![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/147159328/c3bdbf23-e8dd-4665-a296-b7079f185db9)
+
+
+## 2.6.3 Product Architecture:
+
+## 2.6.4 Function Clustering:
+
+![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/147159328/3fb6c857-c096-4e0e-bef7-03ad6ffa1fd6)
+
+## Interaction Between Subsystems:
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+HANDLING | SORTING | INDICATION
+-- | -- | --
+Spatial | 1 | 0
+Data | 0 | 1
+Material | 1 | 0
+  |   |  
+  |   |  
+SORTING | HANDLING | INDICATION
+Spatial | 1 | 0
+Data | 0 | 1
+Material | 1 | 0
+  |   |  
+INDICATION | HANDLING | SORTING
+Spatial | 0 | 0
+Data | 1 | 1
+Material | 0 | 0
+  |   |  
+
+
+<!--EndFragment-->
+</body>
+</html>
