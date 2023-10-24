@@ -46,7 +46,7 @@ SL. No. | Subsystem
 # 2.4 Morphological Chart:
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 Activity - 3 : Morphological Chart
 --
