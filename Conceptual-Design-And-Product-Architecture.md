@@ -55,26 +55,10 @@ Activity - 3 : Morphological Chart
 |1 | Item sorter | ![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/de630473-a8d8-4f6a-8ce1-7eb7aa038d57) STEPPER MOTOR|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/ec4c9a51-a5db-4f02-9be3-cf98cae97a4b) SERVO MOTOR|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/ce64ab24-ca0b-4cee-ad52-87f3ac9c61c0) DC MOTOR|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/9d385926-4e28-4cee-b4ba-25fb57992c55) PNEUMATIC ACTUATOR|
 |2 | Sensors |![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/05c71d7f-8539-4c87-967c-163c41d77ffd)TCS3200|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/c32c003d-31d8-4afb-b66a-c9f6ed126a5a)IR SENSOR|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/b271d047-02ff-4e64-975b-743ec31780b7)PHOTO ELECTRIC SENSOR|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/0953e072-708a-4c31-8d23-55045868d41b)RASBERRY PI CAMERA|
 |3 | Item holder |![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/82c252c1-61e0-4de8-ad3b-38428a824cfe)CYLINDRICAL PIPE|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/077200d2-f246-4008-a176-590db76cebcd)CONICAL BOX|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/afbb6e1c-423c-423c-9bf5-7df74b3c1508)SPIRAL|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/94f6f5f5-46ef-4ab4-9998-8db6d41c8667)CUBICAL BOX|
-
-   |  
-
-
-
-
-
-4 | Movement of items |   |   |   |  
-
-
-
-
-
-5 | Item collector |   |   |   |  
-
-
-
-
-
-6 | Process completion indicator |   |   |   |  
+|4 | Movement of items |![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/112bf5aa-d2ea-4c7b-a319-0e631b41f036)CONVEYER BELT|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/f0186933-2ba8-4fb6-b8c5-cf6bceaf6cc9)ROLLER CONVEYER|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/2f1048a9-86ab-4bd3-928d-5134f259bc62)SLIDER|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/1e0b46ce-d07c-42ab-9f81-a326154449fa)ROBOTIC ARMS|
+|5 | Item collector |![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/49d1930f-e46d-4679-aee1-9b6576b98539)CUBICAL BOX|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/4812210b-d197-4ef6-9a52-79d2d41a500a)BOWL|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/a4372423-fa4c-4a62-9b31-82e91e63a988)GLASS|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/f8455272-d447-49c6-aa27-cc1e3f61df0e)PLATE|
+|6 | Process completion indicator |![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/f2e8495f-060e-469f-b96a-56a6ff3e6971)BUZZER|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/f240fa91-4acf-4e67-b9cd-29b261224f26)NUMBER DISPLAY|![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/9a5f131e-7848-423c-8cb2-f4ff2522e08d)LED BULB| ![image](https://github.com/R-Division-2023-24-Odd/Repo-14/assets/146434746/923d6872-b8b7-42e7-aa0a-58f62801d1b4)SPEAKERS|
+ 
 
 
 
